@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/test';
-import { DashboardPage } from '../pages/DashboardPage';
+const { test, expect } = require('@playwright/test');
+const { DashboardPage } = require('../pages/DashboardPage');
 
 const featureFlag = process.env.E2E_FEATURE_FLAG ?? 'default';
 

@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/test';
-import { LoginPage } from '../pages/LoginPage';
+const { test, expect } = require('@playwright/test');
+const { LoginPage } = require('../pages/LoginPage');
 
 const credentials = {
   username: process.env.E2E_USERNAME ?? 'demo_user',

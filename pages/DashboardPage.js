@@ -1,12 +1,8 @@
-import type { Page } from '@playwright/test';
-
-export class DashboardPage {
-  readonly page: Page;
-  readonly heroBanner = this.page.getByTestId('hero-banner');
-  readonly statsCards = this.page.getByTestId('stats-card');
-
-  constructor(page: Page) {
+class DashboardPage {
+  constructor(page) {
     this.page = page;
+    this.heroBanner = page.getByTestId('hero-banner');
+    this.statsCards = page.getByTestId('stats-card');
   }
 
   async goto() {
@@ -21,3 +17,5 @@ export class DashboardPage {
     await this.statsCards.first().waitFor({ state: 'visible' });
   }
 }
+
+module.exports = { DashboardPage };
