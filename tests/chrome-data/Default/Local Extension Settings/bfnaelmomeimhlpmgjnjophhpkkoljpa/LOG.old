@@ -1,0 +1,10 @@
+2025/11/26-15:57:22.503 affd4 Reusing MANIFEST /Users/overpow/Desktop/lfg-auto/tests/chrome-data/Default/Local Extension Settings/bfnaelmomeimhlpmgjnjophhpkkoljpa/MANIFEST-000001
+2025/11/26-15:57:22.503 affd4 Recovering log #90
+2025/11/26-15:57:22.507 affd4 Reusing old log /Users/overpow/Desktop/lfg-auto/tests/chrome-data/Default/Local Extension Settings/bfnaelmomeimhlpmgjnjophhpkkoljpa/000090.log 
+2025/11/26-15:57:38.337 affd5 Level-0 table #95: started
+2025/11/26-15:57:38.344 affd5 Level-0 table #95: 1197042 bytes OK
+2025/11/26-15:57:38.346 affd5 Delete type=0 #90
+2025/11/26-15:57:38.652 affd4 Compacting 1@1 + 1@2 files
+2025/11/26-15:57:38.660 affd4 Generated table #96@1: 40 keys, 864814 bytes
+2025/11/26-15:57:38.661 affd4 Compacted 1@1 + 1@2 files => 864814 bytes
+2025/11/26-15:57:38.661 affd4 compacted to: files[ 0 0 1 0 0 0 0 ]

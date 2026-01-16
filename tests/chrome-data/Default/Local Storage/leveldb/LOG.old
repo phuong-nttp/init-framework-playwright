@@ -1,0 +1,6 @@
+2025/11/26-15:57:21.407 b003b Reusing MANIFEST /Users/overpow/Desktop/lfg-auto/tests/chrome-data/Default/Local Storage/leveldb/MANIFEST-000001
+2025/11/26-15:57:21.410 b003b Recovering log #32
+2025/11/26-15:57:21.411 b003b Reusing old log /Users/overpow/Desktop/lfg-auto/tests/chrome-data/Default/Local Storage/leveldb/000032.log 
+2025/11/26-15:57:45.778 b003e Level-0 table #36: started
+2025/11/26-15:57:45.781 b003e Level-0 table #36: 21630 bytes OK
+2025/11/26-15:57:45.785 b003e Delete type=0 #32
